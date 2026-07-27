@@ -21,7 +21,7 @@ return {
       invert_signs = false,
       invert_tabline = false,
       inverse = true,
-      contrast = "",
+      contrast = "hard",
       palette_overrides = {},
       overrides = {},
       dim_inactive = false,
