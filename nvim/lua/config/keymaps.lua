@@ -31,7 +31,7 @@ keymap("n", "<leader>ec", function()
 end, { desc = "Edit config" })
 
 -- Todo lists
-keymap("n", "<leader>pt", function()
+keymap("n", "<leader>tt", function()
   local oil = require("oil")
   oil.open("~/todo")
 end, { desc = "View todo lists" })
