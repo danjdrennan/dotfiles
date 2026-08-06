@@ -1,14 +1,15 @@
 -- Display settings; texlab provides formatting via latexindent
-vim.opt_local.shiftwidth = 2
-vim.opt_local.tabstop = 2
-vim.opt_local.softtabstop = 2
-vim.opt_local.spell = true
-vim.opt_local.textwidth = 72
-vim.opt_local.colorcolumn = "72"
-vim.opt_local.wrap = false
+local o = vim.opt_local
+o.shiftwidth = 2
+o.tabstop = 2
+o.softtabstop = 2
+o.spell = true
+o.textwidth = 72
+o.colorcolumn = "72"
+o.wrap = false
 
-vim.opt_local.makeprg = "latexmk -pdf"
-vim.opt_local.errorformat = '%E File "%f"\\, line %l\\, in %\\+%.%#,' ..
+o.makeprg = "latexmk -pdf"
+o.errorformat = '%E File "%f"\\, line %l\\, in %\\+%.%#,' ..
     '%Z%\\s\\+^,' ..
     '%C%\\s%\\+%m,' ..
     '%-G%.%#'

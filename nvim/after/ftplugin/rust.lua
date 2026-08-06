@@ -1,4 +1,5 @@
 -- Display settings only; rust_analyzer handles formatting via rustfmt
-vim.opt_local.textwidth = 100
-vim.opt_local.colorcolumn = "100"
-vim.opt_local.wrap = false
+local o = vim.opt_local
+o.textwidth = 100
+o.colorcolumn = "100"
+o.wrap = false

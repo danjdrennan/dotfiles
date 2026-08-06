@@ -1,4 +1,5 @@
 -- Display settings only; clangd handles formatting via .clang-format
-vim.opt_local.textwidth = 80
-vim.opt_local.colorcolumn = "80"
-vim.opt_local.wrap = false
+local o = vim.opt_local
+o.textwidth = 80
+o.colorcolumn = "80"
+o.wrap = false
