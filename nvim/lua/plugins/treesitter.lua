@@ -11,17 +11,26 @@ return {
       local bundled = { "c", "lua", "markdown", "vim", "vimdoc", "query" }
 
       local wanted = {
-        "bash", "cmake", "cpp", "go", "latex",
-        "python", "rust", "toml", "typst", "yaml", "zig",
+        "bash",
+        "cmake",
+        "cpp",
+        "go",
+        "latex",
+        "python",
+        "rust",
+        "toml",
+        "typst",
+        "yaml",
+        "zig",
       }
 
       local installed = require("nvim-treesitter").get_installed()
       local to_install = vim.iter(wanted)
-        :filter(function(p)
-          return not vim.tbl_contains(installed, p)
-            and not vim.tbl_contains(bundled, p)
-        end)
-        :totable()
+          :filter(function(p)
+            return not vim.tbl_contains(installed, p)
+                and not vim.tbl_contains(bundled, p)
+          end)
+          :totable()
 
       if #to_install > 0 then
         require("nvim-treesitter").install(to_install)

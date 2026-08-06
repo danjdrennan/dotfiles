@@ -99,18 +99,19 @@ keymap("n", "<leader>th", function()
 end, { desc = "Toggle LSP-derived inlay hints" })
 
 keymap("n", "<leader>f", function()
-  local bufnr = vim.api.nvim_get_current_buf()
-  local clients = vim.lsp.get_clients({ bufnr = bufnr })
+    local bufnr = vim.api.nvim_get_current_buf()
+    local clients = vim.lsp.get_clients({ bufnr = bufnr })
 
-  local formatters = {}
-  for _, client in ipairs(clients) do
-    if client.server_capabilities.documentFormattingProvider then
-      table.insert(formatters, client)
+    local formatters = {}
+    for _, client in ipairs(clients) do
+      if client.server_capabilities.documentFormattingProvider then
+        table.insert(formatters, client)
+      end
     end
-  end
 
-  if #formatters > 0 then
-    vim.lsp.buf.format({ id = formatters[1].id })
-  end
-end
+    if #formatters > 0 then
+      vim.lsp.buf.format({ id = formatters[1].id })
+    end
+  end,
+  { desc = "Format current buffer with LSP when supported" }
 )
