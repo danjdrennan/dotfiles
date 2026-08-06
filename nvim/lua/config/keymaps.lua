@@ -91,7 +91,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
 })
 
 keymap("n", "<leader>tf", function()
-  vim.g.disable_autoformat = not vim.g.disable_autoformat
+  vim.l.disable_autoformat = not vim.l.disable_autoformat
 end, { desc = "Toggle Autoformat" })
 
 keymap("n", "<leader>th", function()
