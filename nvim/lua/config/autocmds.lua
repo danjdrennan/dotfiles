@@ -21,8 +21,7 @@ autocmd("BufWritePost", {
   pattern = "*",
   callback = function()
     if not (vim.g.disable_autoformat or vim.b.disable_autoformat or
-      vim.t.disable_autoformat or vim.w.disable_autoformat or
-      vim.l.disable_autoformat) then
+      vim.t.disable_autoformat or vim.w.disable_autoformat) then
       local bufnr = vim.api.nvim_get_current_buf()
       local clients = vim.lsp.get_clients({ bufnr = bufnr })
 
