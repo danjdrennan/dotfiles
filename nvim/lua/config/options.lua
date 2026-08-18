@@ -14,17 +14,7 @@
 --   },
 -- })
 
--- Disable mouse
-vim.o.mouse = ""
-
--- Sync clipboard between OS and Neovim
-vim.o.clipboard = "unnamedplus"
-
--- Split right by default
-vim.o.splitright = true
-
--- Enable break indent
-vim.o.breakindent = true
+vim.g.disable_autoformat = true
 
 -- Save undo history
 vim.o.undofile = true
