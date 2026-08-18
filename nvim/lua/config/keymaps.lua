@@ -99,7 +99,7 @@ keymap("n", "<leader>th", function()
   vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled())
 end, { desc = "Toggle LSP-derived inlay hints" })
 
-keymap("n", "<leader>f", function()
+keymap("n", "grf", function()
     local bufnr = vim.api.nvim_get_current_buf()
     local clients = vim.lsp.get_clients({ bufnr = bufnr })
 
