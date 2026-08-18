@@ -104,7 +104,9 @@ keymap("n", "<leader>f", function()
 
     local formatters = {}
     for _, client in ipairs(clients) do
-      if client.server_capabilities.documentFormattingProvider then
+      -- ref neovim(2024-11-14/454ae672) change to query client capabilities
+      -- See `h: lsp-format` for template of how to do this
+      if client:supports_method('textDocument/formatting') then
         table.insert(formatters, client)
       end
     end

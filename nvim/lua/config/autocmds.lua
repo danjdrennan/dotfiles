@@ -27,7 +27,9 @@ autocmd("BufWritePost", {
 
       local formatters = {}
       for _, client in ipairs(clients) do
-        if client.server_capabilities.documentFormattingProvider then
+        -- See `:h lsp-format` for api changes to get formatting options.
+        -- 2024-11-14, neovim(454ae672) updated this api call.
+        if client:supports_method('textDocument/formatting') then
           table.insert(formatters, client)
         end
       end
