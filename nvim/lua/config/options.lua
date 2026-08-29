@@ -15,6 +15,7 @@
 -- })
 --
 
+vim.g.tex_flavor = "tex"
 vim.g.disable_autoformat = true
 
 -- NOTE: Has to use vim.opt here for append

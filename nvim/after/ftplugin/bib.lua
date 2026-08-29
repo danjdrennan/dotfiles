@@ -6,5 +6,5 @@ o.tabstop = 2
 o.softtabstop = 2
 o.spell = true
 o.textwidth = 72
-o.colorcolumn = "72"
+o.colorcolumn = "73"
 o.wrap = false
