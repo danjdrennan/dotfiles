@@ -1,0 +1,27 @@
+total 164M
+-rwxrwxr-x 1 danjd danjd 6.0M Sep  4  2025 bat
+lrwxrwxrwx 1 danjd danjd    6 Mar  6  2025 cargo -> rustup
+-rwxrwxr-x 1 danjd danjd 4.2M May  8 23:25 cargo-cache
+lrwxrwxrwx 1 danjd danjd    6 Mar  6  2025 cargo-clippy -> rustup
+lrwxrwxrwx 1 danjd danjd    6 Mar  6  2025 cargo-fmt -> rustup
+lrwxrwxrwx 1 danjd danjd    6 Mar  6  2025 cargo-miri -> rustup
+lrwxrwxrwx 1 danjd danjd    6 Mar  6  2025 clippy-driver -> rustup
+-rwxrwxr-x 1 danjd danjd 3.9M Apr  5 21:40 fd
+-rwxrwxr-x 1 danjd danjd 1.3M Apr  5 03:54 hyperfine
+-rwxrwxr-x 1 danjd danjd 5.2M May 28 19:02 just
+-rwxrwxr-x 1 danjd danjd  14M Jun 16 12:28 kuva
+-rwxrwxr-x 1 danjd danjd  11M Apr 19 08:12 mmdr
+-rwxrwxr-x 1 danjd danjd  27M May 21 14:57 rg
+lrwxrwxrwx 1 danjd danjd    6 Mar  6  2025 rls -> rustup
+lrwxrwxrwx 1 danjd danjd    6 Mar  6  2025 rust-analyzer -> rustup
+lrwxrwxrwx 1 danjd danjd    6 Mar  6  2025 rustc -> rustup
+lrwxrwxrwx 1 danjd danjd    6 Mar  6  2025 rustdoc -> rustup
+lrwxrwxrwx 1 danjd danjd    6 Mar  6  2025 rustfmt -> rustup
+lrwxrwxrwx 1 danjd danjd    6 Mar  6  2025 rust-gdb -> rustup
+lrwxrwxrwx 1 danjd danjd    6 Mar  6  2025 rust-gdbgui -> rustup
+lrwxrwxrwx 1 danjd danjd    6 Mar  6  2025 rust-lldb -> rustup
+-rwxr-xr-x 1 danjd danjd  20M Mar 18 23:53 rustup
+-rwxrwxr-x 1 danjd danjd 8.0M Apr  7 23:08 stylua
+-rwxrwxr-x 1 danjd danjd 5.2M Feb 14 10:26 tokei
+-rwxrwxr-x 1 danjd danjd  12M Apr  4 04:19 tree-sitter
+-rwxrwxr-x 1 danjd danjd  49M Jun 29 00:28 typst
