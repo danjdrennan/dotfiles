@@ -1,5 +1,15 @@
+autoload -Uz add-zsh-hook
+
+update_today() {
+  TODAY=$(date --iso-8601)
+}
+PROMPT_COMMAND="update_today; ${PROMPT_COMMAND:-}"
+
+add-zsh-hook precmd update_today
+
 export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
 export PATH="/home/danjd/.pixi/bin:$PATH"
+
 
 # cuda
 export PATH="/usr/local/cuda-12.8/bin:$PATH"
