@@ -30,8 +30,12 @@ keymap("n", "<leader>ec", function()
   oil.open(vim.fn.stdpath("config"))
 end, { desc = "Edit config" })
 
--- Todo lists
-keymap("n", "<leader>tt", function()
+keymap("n", "<leader>es", function()
+  local ts_file = vim.fs.normalize("~/today.md")
+  vim.cmd.edit(ts_file)
+end, { desc = "Edit timesheet" })
+
+keymap("n", "<leader>et", function()
   local oil = require("oil")
   oil.open("~/todo")
 end, { desc = "View todo lists" })
