@@ -3,57 +3,6 @@ export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$HOME/.cargo/bin:$PATH
 export PATH=$PATH:/usr/local/go/bin
 export PATH=$PATH:/opt/texlive2026/bin/x86_64-linux
 
-# BUG: <C-a/x> mappings reverse order when editing this file in neovim/ghostty.
-#
-# Problem occurs using a new surface in ghostty with neovim. Reproduction
-# required changing directories. I was compiling llvm-22 with ninja (16 procs,
-# not all 32 available threads) in the main surface when I split a new tab to
-# continue editing configs.
-#
-# Environment:
-#
-#     Linux 7.0.0-30-generic #30~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC
-#     Fri Aug  7 13:27:52 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
-#
-#     VIM - Vi IMproved 9.1 (2024 Jan 02, compiled Aug 18 2026 20:09:09)
-#     Included patches: 1-16, 647, 678, 697
-#     - Replicates in vim? No
-#
-#     NVIM v0.13.0-dev-1860+g6423657352
-#     Build type: zig build -Doptimize=ReleaseFast -Dtarget=x86_64-linux-gnu
-#     LuaJIT 2.1.1774896198
-#     - Occurs in neovim? Yes
-#
-#     Ghostty 1.3.2-main-+36676c572
-#
-#     Version
-#       - version: 1.3.2-main-+36676c572
-#       - channel: tip
-#     Build Config
-#       - Zig version   : 0.16.0
-#       - build mode    : .ReleaseFast
-#       - app runtime   : .gtk
-#       - font engine   : .fontconfig_freetype
-#       - renderer      : renderer.generic.Renderer(renderer.OpenGL)
-#       - libxev        : io_uring
-#       - kernel version: 7.0.0-30-generic
-#       - desktop env   : other
-#       - GTK version   :
-#         build         : 4.14.5
-#         runtime       : 4.14.5
-#       - libadwaita    : enabled
-#         build         : 1.5.0
-#         runtime       : 1.5.0
-#       - libX11        : enabled
-#       - libwayland    : disabled
-#
-# NOTE:
-#   - kernel: kernel version changed 7.0.0-29 -> 7.0.0-30 when first
-#     encountering issue.
-#   - ghostty surface: In a second ghostty window from the original build
-#   - filetype: Seems only to occur in the zshenv file and zshrc file. Other
-#     files edited in the same session (nvim/ghostty) had the proper keybinds.
-
 export PATH=$PATH:/$HOME/.local/llvm-22/bin
 export PATH=$PATH:/$HOME/.local/llvm-23/bin
 
