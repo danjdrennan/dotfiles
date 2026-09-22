@@ -31,7 +31,9 @@ keymap("n", "<leader>ec", function()
 end, { desc = "Edit config" })
 
 keymap("n", "<leader>es", function()
-  local ts_file = vim.fs.normalize("~/today.md")
+  local today = os.date("*t")
+  local fname = string.format('~/timesheet/%d-%02d-%02d.md', today.year, today.month, today.day)
+  local ts_file = vim.fs.normalize(fname)
   vim.cmd.edit(ts_file)
 end, { desc = "Edit timesheet" })
 

@@ -10,9 +10,9 @@ export MANPATH=$MANPATH:/opt/texlive2026/tex-mf/doc/man
 export MANPATH=$MANPATH:$HOME/.local/gh_2.96.0_linux_amd64/share/man/
 
 export DOWNLOADS=$HOME/Downloads
-export CODE="/mnt/code"
-export COURSES="/mnt/courses"
-export DATA="/mnt/data"
+export CODE="/code"
+export COURSES="/courses"
+export DATA="/data"
 
 export PHD=/home/danjd/projects/phd-completion
 
