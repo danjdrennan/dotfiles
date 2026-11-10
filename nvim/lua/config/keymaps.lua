@@ -43,7 +43,6 @@ keymap("n", "<leader>tt", function()
 end, { desc = "View todo lists" })
 
 keymap("n", "<leader>e", vim.diagnostic.open_float, { desc = "Open floating diagnostic message" })
-keymap("n", "<leader>lq", vim.diagnostic.setloclist, { desc = "Open diagnostics loc list" })
 keymap("n", "<leader>q", vim.diagnostic.setqflist, { desc = "Open diagnostics list" })
 
 keymap("n", "<leader>ic", function()
