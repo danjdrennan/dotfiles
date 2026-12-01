@@ -14,7 +14,7 @@ export CODE="/code"
 export COURSES="/courses"
 export DATA="/data"
 
-export PHD=/home/danjd/projects/phd-completion
+export PHD=/home/danjd/phd-completion
 
 alias glu="git lu"
 alias gca="git ca"
