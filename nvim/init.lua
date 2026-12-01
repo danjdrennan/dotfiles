@@ -26,7 +26,9 @@ require("lazy").setup("plugins", {
   checker = { enabled = false },
 })
 
--- Enable LSP servers (configs live in lsp/*.lua, auto-discovered by Neovim)
+-- Enable language servers listed in path lsp/*.lua. See
+--    lsp-new-config
+-- for details
 vim.lsp.enable({
   "clangd",
   "lua_ls",

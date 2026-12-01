@@ -8,7 +8,7 @@ o.textwidth = 72
 o.colorcolumn = "73"
 o.wrap = false
 
-o.makeprg = "latexmk -pdf"
+o.makeprg = "latexmk"
 o.errorformat = '%E File "%f"\\, line %l\\, in %\\+%.%#,' ..
     '%Z%\\s\\+^,' ..
     '%C%\\s%\\+%m,' ..
