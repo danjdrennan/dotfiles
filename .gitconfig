@@ -8,6 +8,8 @@
 [alias]
 	slog = log --oneline
 	graph = log --oneline --graph --all
+  st = status
+  ca = commit -a
 [filter "lfs"]
 	clean = git-lfs clean -- %f
 	smudge = git-lfs smudge -- %f
