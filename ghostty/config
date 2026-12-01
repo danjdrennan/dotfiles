@@ -9,9 +9,8 @@ cursor-style-blink = false
 shell-integration-features = no-cursor
 
 theme = Gruvbox Dark Hard
-font-size = 14
+font-size = 12
 font-family = ""
-font-family = Iosevka
 font-feature = -calt
 font-feature = -liga
 font-feature = -dlig
