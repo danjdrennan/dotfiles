@@ -10,7 +10,7 @@
 	graph = log --oneline --graph --all
   st = status
   ca = commit -a
-	bt = switch -c 2026-12-07
+	lu = ls-files --others --exclude-standard
 [filter "lfs"]
 	clean = git-lfs clean -- %f
 	smudge = git-lfs smudge -- %f

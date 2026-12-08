@@ -15,7 +15,6 @@ export PATH=$PATH:/$HOME/.local/llvm-23/bin
 export PATH=$PATH:/opt/texlive2026/bin/x86_64-linux
 export PATH=$PATH:/usr/local/go/bin
 
-alias gbt="git bt"
 alias gca="git ca"
 alias glu="git lu"
 alias gst="git st"
